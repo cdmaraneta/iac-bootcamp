@@ -31,7 +31,7 @@ terraform {
 variable "environment" {
   type        = string
   description = "Deployment environment (dev, staging, production)"
-  default     = "dev"
+  default     = "staging"
 
   validation {
     condition     = contains(["dev", "staging", "production"], var.environment)
